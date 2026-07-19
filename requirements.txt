@@ -1,0 +1,14 @@
+# ── Ichimoku Strategy Suite — dependencies ─────────────────────────────
+# Pinned to stable, mutually-compatible versions known to build on
+# Streamlit Community Cloud (Python 3.11–3.13). Bump at your own pace.
+
+streamlit>=1.40,<2.0
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+plotly>=5.24,<6.0
+yfinance>=0.2.50
+
+# Optional: enables the "🔴 Live auto-refresh" sidebar toggle.
+# The app degrades gracefully without it (shows an install hint), so it's
+# safe to keep — but you can delete this line if you don't want live refresh.
+streamlit-autorefresh>=1.0.1
